@@ -1,0 +1,6 @@
+node_modules/
+backend/gallery.db
+frontend/node_modules/
+frontend/.env
+img/
+
