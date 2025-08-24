@@ -9,9 +9,7 @@ const db = new sqlite3.Database('./gallery.db');
 app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-app.use('/img', express.static(path.join(__dirname, 'img')));
-
-
+app.use(express.static(path.join(__dirname, '../frontend')));
 
 
 // DB 테이블 생성
