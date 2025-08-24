@@ -5,7 +5,7 @@ const cors = require('cors');
 
 const app = express();
 const db = new sqlite3.Database('./gallery.db');
-
+const PORT = process.env.PORT || 3000;
 app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
@@ -41,4 +41,6 @@ db.get("SELECT * FROM artworks WHERE title = ?", ["Local Test"], (err, row) => {
   }
 });
 
-app.listen(3000, () => console.log('Backend running on http://localhost:3000'));
+app.listen(PORT, () => {
+  console.log(`Backend running on http://localhost:${PORT}`);
+});
