@@ -3,18 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Own Art Gallery</title>
+  <title>Exhibition Art</title>
   <link rel="stylesheet" href="style.css">
+  
+  <link rel="icon" href="webtab_no_border.png" type="image/png">
+  
 </head>
 <body>
-  <!-- 헤더 배너 -->
   <header class="banner">
-    <h1>Own Art</h1>
-    <p>Curated gallery experience</p>
+    <span class="gradient-text">LiLao Exhibition Arts</span>
   </header>
 
-  <!-- 갤러리 영역 -->
+  <div id="lightbox">
+    <img src="" alt="lightbox image">
+  </div>
+
   <main id="gallery" class="gallery"></main>
+
+  <div id="loading-spinner" class="spinner-container">
+    <div class="spinner"></div>
+  </div>
+
+  <section class="bottom-slider-container">
+    <h2 class="slider-title">GALLERY SHOW</h2>
+    <div class="slider-wrapper"></div>
+  </section>
 
   <script src="app.js"></script>
 </body>
